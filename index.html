@@ -1,0 +1,333 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JOTA F Instalações Industriais | Montagem de Tubulações e Instalações Industriais</title>
+  <meta name="description" content="JOTA F Instalações Industriais: montagem de tubulações, serralheria industrial e manutenção preventiva/corretiva com segurança, precisão e experiência.">
+
+  <!-- ============================================================
+       FONTES (Google Fonts)
+       - Oswald: usada em títulos (visual técnico/industrial, condensada)
+       - Inter: usada em textos corridos (legibilidade)
+       Para trocar as fontes, altere os links abaixo e as variáveis
+       --font-heading / --font-body em css/style.css
+  ============================================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       CABEÇALHO / NAVEGAÇÃO
+       - Troque o arquivo em img/logo.svg pela logo real da empresa
+       - Os links do menu usam âncoras (#id) para rolagem suave
+  ============================================================ -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+
+      <a href="#topo" class="logo" aria-label="JOTA F Instalações Industriais - Início">
+        <!-- LOGO da empresa (JOTA F Instalações Industriais), incorporada
+             diretamente no arquivo como imagem em base64 para manter o
+             projeto em um único arquivo, sem pastas/arquivos externos. -->
+        <img class="logo__img" src="img/jotaf-logo.jpeg">
+        <span class="logo__text">JOTA F<span class="logo__text-sub">INSTALAÇÕES INDUSTRIAIS</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <ul class="nav__list">
+          <li><a href="#topo" class="nav__link">Início</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre Nós</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços &amp; Portfólio</a></li>
+          <li><a href="#clientes" class="nav__link">Clientes</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO / INÍCIO
+         - Altere o título, subtítulo e imagem de fundo conforme necessário
+         - Imagem de fundo definida em css/style.css (.hero) -> troque a URL lá
+    ============================================================ -->
+    <section class="hero" id="inicio">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Montagem de Tubulações &amp; Instalações Industriais</p>
+        <h1 class="hero__title">
+          Estrutura, precisão e segurança em cada metro de tubulação instalada
+        </h1>
+        <p class="hero__subtitle">
+          A JOTA F entrega projetos de montagem de tubulações e instalações industriais com rigor técnico, cumprimento de prazos e total conformidade com as normas de segurança do trabalho.
+        </p>
+        <div class="hero__actions">
+          <a href="#servicos" class="btn btn--secondary">Nossos Serviços</a>
+          <a href="#contato" class="btn btn--primary">Fale Conosco</a>
+        </div>
+
+        <dl class="hero__stats">
+          <div class="hero__stat">
+            <dt>Anos de atuação</dt>
+            <dd>15+</dd>
+          </div>
+          <div class="hero__stat">
+            <dt>Projetos entregues</dt>
+            <dd>300+</dd>
+          </div>
+          <div class="hero__stat">
+            <dt>Acidentes com afastamento</dt>
+            <dd>Zero</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Faixa de sinalização - elemento de assinatura, usado apenas aqui -->
+    <div class="hazard-strip" aria-hidden="true"></div>
+
+    <!-- ============================================================
+         SOBRE NÓS
+    ============================================================ -->
+    <section class="section sobre" id="sobre">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-head__eyebrow">Quem somos</p>
+          <h2 class="section-head__title">Engenharia de tubulações com histórico de confiança</h2>
+        </div>
+
+        <div class="sobre__content">
+          <div class="sobre__text">
+            <!-- TEXTO: edite o parágrafo abaixo com a história real da empresa -->
+            <p>
+              A JOTA F Instalações Industriais atua na montagem de tubulações e instalações industriais, atendendo plantas fabris, indústrias de processo e obras de grande porte. Ao longo dos anos, construímos uma reputação baseada em precisão técnica, cumprimento rigoroso de prazos e respeito absoluto às normas regulamentadoras de segurança do trabalho.
+            </p>
+            <p>
+              Nossa equipe é formada por profissionais qualificados e certificados, treinados para atuar em ambientes industriais de alta exigência, sempre com uso completo de Equipamentos de Proteção Individual (EPIs) e adesão estrita aos procedimentos de segurança de cada cliente.
+            </p>
+          </div>
+
+          <ul class="sobre__highlights">
+            <li class="highlight-card">
+              <span class="highlight-card__index">01</span>
+              <h3 class="highlight-card__title">Rigor com Segurança</h3>
+              <p class="highlight-card__text">Uso obrigatório de EPIs e procedimentos alinhados às NRs em todas as frentes de trabalho.</p>
+            </li>
+            <li class="highlight-card">
+              <span class="highlight-card__index">02</span>
+              <h3 class="highlight-card__title">Equipe Qualificada</h3>
+              <p class="highlight-card__text">Soldadores, montadores e serralheiros certificados, com treinamento técnico contínuo.</p>
+            </li>
+            <li class="highlight-card">
+              <span class="highlight-card__index">03</span>
+              <h3 class="highlight-card__title">Pontualidade</h3>
+              <p class="highlight-card__text">Planejamento de obra estruturado para entregar cada etapa dentro do cronograma acordado.</p>
+            </li>
+            <li class="highlight-card">
+              <span class="highlight-card__index">04</span>
+              <h3 class="highlight-card__title">Precisão Técnica</h3>
+              <p class="highlight-card__text">Execução conforme projeto, isometrias e normas técnicas, com controle de qualidade em cada etapa.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVIÇOS & PORTFÓLIO
+         - Troque as imagens em img/ pelas fotos reais dos projetos
+         - Sugestão de busca (Unsplash/Pexels): "industrial pipe welding
+           safety helmet", "pipefitter PPE", "industrial maintenance worker"
+    ============================================================ -->
+    <section class="section servicos" id="servicos">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-head__eyebrow">O que fazemos</p>
+          <h2 class="section-head__title">Serviços &amp; Portfólio</h2>
+        </div>
+
+        <div class="servicos__grid">
+          <article class="service-card">
+            <div class="service-card__frame">
+              <img src="https://images.unsplash.com/photo-1455165814004-1126a7199f9b?auto=format&fit=crop&w=640&q=80" alt="Profissional realizando montagem de tubulação industrial com EPI completo" loading="lazy">
+            </div>
+            <h3 class="service-card__title">Montagem de Tubulações</h3>
+            <p class="service-card__text">Fabricação, montagem e alinhamento de tubulações industriais em aço carbono e inox, conforme isometrias e normas técnicas.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__frame">
+              <img src="https://images.unsplash.com/photo-1466779561253-0a08336ba2ab?auto=format&fit=crop&w=640&q=80" alt="Profissional soldando estrutura metálica com EPI completo" loading="lazy">
+            </div>
+            <h3 class="service-card__title">Serralheria Industrial</h3>
+            <p class="service-card__text">Fabricação de estruturas metálicas, suportes, plataformas e escadas para suporte a linhas de produção e tubulações.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__frame">
+              <img src="https://images.unsplash.com/photo-1526634140919-468dc3ae3870?auto=format&fit=crop&w=640&q=80" alt="Equipe de manutenção industrial inspecionando equipamento com EPI completo" loading="lazy">
+            </div>
+            <h3 class="service-card__title">Manutenção Preventiva e Corretiva</h3>
+            <p class="service-card__text">Planos de manutenção programada e atendimento corretivo ágil, reduzindo paradas não planejadas na sua operação.</p>
+          </article>
+        </div>
+
+        <!-- Galeria de projetos realizados -->
+        <div class="gallery">
+          <h3 class="gallery__title">Projetos realizados</h3>
+          <div class="gallery__grid">
+            <div class="gallery__item"><img src="https://images.unsplash.com/photo-1508465818649-14a170138405?auto=format&fit=crop&w=500&q=80" alt="Foto de projeto industrial executado pela JOTA F" loading="lazy"></div>
+            <div class="gallery__item"><img src="https://images.unsplash.com/photo-1564182998523-6923112e7d6b?auto=format&fit=crop&w=500&q=80" alt="Foto de projeto industrial executado pela JOTA F" loading="lazy"></div>
+            <div class="gallery__item"><img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=500&q=80" alt="Foto de projeto industrial executado pela JOTA F" loading="lazy"></div>
+            <div class="gallery__item"><img src="https://images.unsplash.com/photo-1538474705339-e87de81450e8?auto=format&fit=crop&w=500&q=80" alt="Foto de projeto industrial executado pela JOTA F" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CLIENTES / PARCEIROS - Carrossel infinito
+         - Substitua os placeholders em img/clientes/ pelas logos reais
+         - A lista de <li> é duplicada via JS para o loop ficar contínuo
+    ============================================================ -->
+    <section class="section clientes" id="clientes">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-head__eyebrow">Confiança</p>
+          <h2 class="section-head__title">Clientes &amp; Parceiros</h2>
+        </div>
+      </div>
+
+      <div class="marquee" id="marquee">
+        <ul class="marquee__track" id="marqueeTrack">
+          <li class="marquee__item">
+            <img class="client-logo" src="img/clientes/Fiat_logo.svg.webp" alt="Fiat" loading="lazy">
+          </li>
+          <li class="marquee__item">
+            <img class="client-logo" src="img/clientes/volks.png" alt="Volkswagen" loading="lazy">
+          </li>
+          <li class="marquee__item">
+            <img class="client-logo" src="img/clientes/new-gm-logo.jpg" alt="GM" loading="lazy">
+          </li>
+          <li class="marquee__item">
+            <img class="client-logo" src="img/clientes/embraer.jpg" alt="Embraer" loading="lazy">
+          </li>
+          <li class="marquee__item">
+            <img class="client-logo" src="img/clientes/Pilkington logo.png " alt="Pilkington" loading="lazy">
+          </li>
+          <li class="marquee__item">
+            <img class="client-logo" src="img/clientes/petr.png" alt="Petrobras" loading="lazy">
+          </li>
+          <li class="marquee__item">
+            <img class="client-logo" src="img/clientes/vale.svg" alt="Vale" loading="lazy">
+          </li>
+          <li class="marquee__item">
+            <img class="client-logo" src="img/clientes/weg.jpg" alt="WEG" loading="lazy">
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTATO
+         - Edite e-mail, telefone, endereço e horário abaixo
+         - O formulário usa JS de demonstração (sem back-end real).
+           Para envio real, substitua o action/fetch em js/script.js
+           por sua API, ou use um serviço como Formspree/EmailJS.
+    ============================================================ -->
+    <section class="section contato" id="contato">
+      <div class="container contato__grid">
+
+        <div class="contato__info">
+          <h3 class="section-head__title">Entre em contato</h3>
+          <p class="contato__lead">Nossa equipe está pronta para atender dúvidas técnicas, solicitações comerciais e projetos de instalação industrial.</p>
+
+          <ul class="contato__list">
+            <li>
+              <span class="contato__label">E-mail</span>
+              <a href="mailto:contato@jotaf.com.br">contato@jotaf.com.br</a>
+            </li>
+            <li>
+              <span class="contato__label">Telefone / WhatsApp</span>
+              <a href="https://wa.me/5511999999999" target="_blank" rel="noopener">(11) 99999-9999</a>
+            </li>
+            <li>
+              <span class="contato__label">Endereço</span>
+              <span>Av. Industrial, 1000 - Distrito Industrial, São Paulo/SP</span>
+            </li>
+            <li>
+              <span class="contato__label">Horário de Atendimento</span>
+              <span>Segunda a Sexta, 08h às 18h</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       RODAPÉ
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <div class="logo">
+          <img class="logo__img" src="data:image/png;base64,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" alt="JOTA F Instalações Industriais" width="200" height="174">
+          <span class="logo__text">JOTA F<span class="logo__text-sub">INSTALAÇÕES INDUSTRIAIS</span></span>
+        </div>
+        <p class="footer__tagline">Montagem de tubulações e instalações industriais com segurança e precisão.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Links rápidos">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#topo">Início</a></li>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#servicos">Serviços &amp; Portfólio</a></li>
+          <li><a href="#clientes">Clientes</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__social">
+        <h4>Redes Sociais</h4>
+        <!-- LINKS: substitua os href="#" abaixo pelos links reais das redes sociais -->
+        <div class="footer__social-icons">
+          <a href="#" aria-label="LinkedIn" class="social-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.49 6S0 4.88 0 3.5 1.11 1 2.49 1s2.49 1.12 2.49 2.5zM.24 8.25h4.5V23h-4.5V8.25zM8.5 8.25h4.31v2.01h.06c.6-1.14 2.07-2.34 4.26-2.34 4.55 0 5.39 3 5.39 6.9V23h-4.5v-6.94c0-1.65-.03-3.78-2.3-3.78-2.3 0-2.65 1.8-2.65 3.66V23h-4.5V8.25z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.8.24 2.22.4.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.35 1.05.4 2.22.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.24 1.8-.4 2.22-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.05.35-2.22.4-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.24-2.22-.4-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.35-1.05-.4-2.22C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.24-1.8.4-2.22.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.05-.35 2.22-.4C8.42 2.21 8.8 2.2 12 2.2zm0 1.98c-3.14 0-3.5.01-4.73.07-.96.04-1.48.2-1.82.34-.46.18-.79.39-1.13.73-.34.34-.55.67-.73 1.13-.14.34-.3.86-.34 1.82-.06 1.23-.07 1.59-.07 4.73s.01 3.5.07 4.73c.04.96.2 1.48.34 1.82.18.46.39.79.73 1.13.34.34.67.55 1.13.73.34.14.86.3 1.82.34 1.23.06 1.59.07 4.73.07s3.5-.01 4.73-.07c.96-.04 1.48-.2 1.82-.34.46-.18.79-.39 1.13-.73.34-.34.55-.67.73-1.13.14-.34.3-.86.34-1.82.06-1.23.07-1.59.07-4.73s-.01-3.5-.07-4.73c-.04-.96-.2-1.48-.34-1.82-.18-.46-.39-.79-.73-1.13-.34-.34-.67-.55-1.13-.73-.34-.14-.86-.3-1.82-.34-1.23-.06-1.59-.07-4.73-.07zm0 3.38a4.44 4.44 0 110 8.88 4.44 4.44 0 010-8.88zm0 7.32a2.88 2.88 0 100-5.76 2.88 2.88 0 000 5.76zm5.65-7.5a1.04 1.04 0 11-2.08 0 1.04 1.04 0 012.08 0z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.16 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.78 8.44-4.94 8.44-9.94z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="anoAtual"></span> JOTA F Instalações Industriais. Todos os direitos reservados.</p>
+      <p class="footer__legal">CNPJ 00.000.000/0001-00 · Este site é meramente informativo, não constituindo proposta comercial vinculante.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
